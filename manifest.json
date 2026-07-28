@@ -1,0 +1,17 @@
+{
+"name": "ReefHaven 3D - 夢幻 3D 珊瑚礁海水魚水族缸 App",
+"short_name": "ReefHaven3D",
+"description": "3D 擬真熱帶魚生態水族 App，包含 Three.js PBR 小丑魚、藍倒吊、黃三角倒吊、火焰神仙與螢光珊瑚水族箱模擬",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#020617",
+"theme_color": "#0284c7",
+"orientation": "portrait",
+"icons": [
+{
+"src": "data:image/svg+xml;utf8,🐠",
+"sizes": "192x192 512x512",
+"type": "image/svg+xml"
+}
+]
+}
